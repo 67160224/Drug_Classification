@@ -1,0 +1,12 @@
+{
+  "model_type": "RandomForestClassifier",
+  "accuracy": 0.975,
+  "features": [
+    "Age",
+    "Sex",
+    "BP",
+    "Cholesterol",
+    "Na_to_K"
+  ],
+  "target": "Drug"
+}
